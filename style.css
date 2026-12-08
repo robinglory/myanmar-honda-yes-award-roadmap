@@ -22,12 +22,12 @@ body {
     font-family: 'Noto Sans Myanmar', -apple-system, BlinkMacSystemFont, sans-serif;
     background-color: var(--bg-color);
     color: var(--text-color);
-    line-height: 1.65;
+    line-height: 1.95;
 }
 
 h1, h2, h3, h4, h5, h6, .serif-font {
     font-family: 'Libre Baskerville', 'Noto Sans Myanmar', Georgia, serif;
-    line-height: 1.35;
+    line-height: 1.55;
 }
 
 /* SCROLL PROGRESS BAR */
@@ -260,7 +260,8 @@ h1, h2, h3, h4, h5, h6, .serif-font {
 .stage-list li {
     position: relative;
     padding-left: 16px;
-    margin-bottom: 6px;
+    margin-bottom: 10px;
+    line-height: 1.85;
 }
 
 .stage-list li:last-child {
@@ -553,7 +554,7 @@ h1, h2, h3, h4, h5, h6, .serif-font {
 .doc-desc {
     color: var(--text-muted-warm);
     font-size: 0.86rem;
-    line-height: 1.6;
+    line-height: 1.85; 
     margin-bottom: 16px;
 }
 
@@ -626,7 +627,7 @@ h1, h2, h3, h4, h5, h6, .serif-font {
     color: #1c1917;
 }
 
-/* ANALYTICS & CRITERIA SECTION */
+/* ANALYTICS & UNIFIED ARCHIVE SECTION */
 .analytics-wrapper {
     background: var(--card-bg);
     border-radius: 16px;
@@ -642,7 +643,7 @@ h1, h2, h3, h4, h5, h6, .serif-font {
     border-radius: 12px;
     padding: 22px 26px;
     color: #f5f1eb;
-    margin-bottom: 26px;
+    margin-bottom: 24px;
     box-shadow: 0 10px 24px rgba(28, 25, 23, 0.14);
 }
 
@@ -658,6 +659,38 @@ h1, h2, h3, h4, h5, h6, .serif-font {
     text-transform: uppercase;
     display: inline-flex;
     align-items: center;
+}
+
+.cohort-toggle-group {
+    display: inline-flex;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(184, 147, 63, 0.35);
+    border-radius: 50px;
+    padding: 3px;
+    gap: 3px;
+}
+
+.cohort-toggle-btn {
+    border: none;
+    background: transparent;
+    color: #d6d3d1;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.cohort-toggle-btn:hover {
+    color: #ffffff;
+}
+
+.cohort-toggle-btn.active {
+    background-color: var(--accent-gold);
+    color: #1c1917;
+    font-weight: 700;
 }
 
 .analytics-hero-header h2 {
@@ -689,12 +722,124 @@ h1, h2, h3, h4, h5, h6, .serif-font {
     font-family: 'Noto Sans Myanmar', sans-serif !important;
 }
 
-.criteria-item {
-    background: #faf7f2;
+.sub-tab-group {
+    display: inline-flex;
+    background-color: #f5f1eb;
     border: 1px solid var(--border-color);
-    border-left: 3px solid var(--accent-gold);
-    border-radius: 8px;
-    padding: 10px 14px;
+    border-radius: 50px;
+    padding: 2px;
+    gap: 2px;
+}
+
+.sub-tab-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-muted-warm);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 4px 11px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sub-tab-btn.active {
+    background-color: var(--eco-green);
+    color: #ffffff;
+}
+
+.archive-footer-strip {
+    background-color: #faf7f2;
+    border: 1px solid var(--border-color);
+}
+
+/* STANDALONE 2025 CAMPUS PROGRESSION CARD */
+.campus-standalone-card {
+    background-color: #fcfaf7;
+    border-color: var(--border-color) !important;
+    border-left: 4px solid var(--accent-gold) !important;
+}
+
+.gender-badge-box {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+}
+
+.campus-clean-table {
+    font-size: 0.82rem;
+    color: var(--text-color);
+    margin-bottom: 0;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.campus-clean-table thead th {
+    background-color: #f5f1eb;
+    color: var(--dark-charcoal);
+    font-weight: 700;
+    border-bottom: 2px solid var(--border-color);
+    padding: 10px 12px;
+    font-size: 0.76rem;
+    vertical-align: middle;
+}
+
+.th-sub {
+    font-weight: 400;
+    font-size: 0.68rem;
+    color: var(--text-muted-warm);
+}
+
+.campus-clean-table tbody td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #f0ebe2;
+    background-color: #ffffff;
+}
+
+.campus-clean-table tbody tr.row-winner td {
+    background-color: rgba(184, 147, 63, 0.05);
+}
+
+.campus-clean-table tfoot td {
+    background-color: #f5f1eb;
+    border-top: 2px solid var(--border-color);
+    padding: 10px 12px;
+    font-size: 0.8rem;
+}
+
+.pct-hint {
+    font-size: 0.7rem;
+    color: var(--text-muted-warm);
+}
+
+.mini-funnel-bar {
+    width: 100%;
+    height: 6px;
+    background-color: #ece6dc;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 3px;
+}
+
+.mini-funnel-bar span {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+}
+
+.winner-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 22px;
+    padding: 0 9px;
+    border-radius: 50px;
+    background: rgba(184, 147, 63, 0.18);
+    color: #8c6239;
+    font-weight: 700;
+    font-size: 0.74rem;
+    border: 1px solid rgba(184, 147, 63, 0.45);
 }
 
 .callout-box {
@@ -709,7 +854,7 @@ h1, h2, h3, h4, h5, h6, .serif-font {
     font-family: 'Noto Sans Myanmar', sans-serif;
     color: #3f3a36;
     font-size: 0.92rem;
-    line-height: 1.75;
+    line-height: 2.0;
     padding: 12px;
 }
 
@@ -915,7 +1060,9 @@ body.dark-mode .analytics-wrapper .bg-white {
 body.dark-mode .doc-desc,
 body.dark-mode .section-sub,
 body.dark-mode .text-secondary,
-body.dark-mode .text-muted {
+body.dark-mode .text-muted,
+body.dark-mode .th-sub,
+body.dark-mode .pct-hint {
     color: #a8a29e !important;
 }
 
@@ -955,11 +1102,62 @@ body.dark-mode .btn-custom-outline:hover {
     color: var(--accent-gold) !important;
 }
 
-body.dark-mode .criteria-item {
+body.dark-mode .sub-tab-group {
+    background-color: #292524 !important;
+    border-color: #3f3a36 !important;
+}
+
+body.dark-mode .sub-tab-btn {
+    color: #a8a29e;
+}
+
+body.dark-mode .sub-tab-btn.active {
+    background-color: var(--eco-green);
+    color: #ffffff;
+}
+
+body.dark-mode .archive-footer-strip,
+body.dark-mode .campus-standalone-card,
+body.dark-mode .gender-badge-box {
     background-color: rgba(255, 255, 255, 0.03) !important;
     border-color: #332e29 !important;
-    border-left-color: var(--accent-gold) !important;
+}
+
+body.dark-mode .campus-clean-table {
+    background-color: #1a1715 !important;
     color: #eae5dc !important;
+}
+
+body.dark-mode .campus-clean-table thead th {
+    background-color: #292524 !important;
+    color: #d4b05c !important;
+    border-color: #3f3a36 !important;
+}
+
+body.dark-mode .campus-clean-table tbody td {
+    background-color: #1a1715 !important;
+    color: #eae5dc !important;
+    border-color: #2e2a25 !important;
+}
+
+body.dark-mode .campus-clean-table tbody tr.row-winner td {
+    background-color: rgba(212, 176, 92, 0.08) !important;
+}
+
+body.dark-mode .campus-clean-table tfoot td {
+    background-color: #25221e !important;
+    color: #f5f1eb !important;
+    border-color: #3f3a36 !important;
+}
+
+body.dark-mode .mini-funnel-bar {
+    background-color: #2e2a25;
+}
+
+body.dark-mode .winner-pill {
+    background: rgba(212, 176, 92, 0.2);
+    color: #d4b05c;
+    border-color: rgba(212, 176, 92, 0.45);
 }
 
 body.dark-mode .callout-box {
@@ -1066,6 +1264,8 @@ body.dark-mode footer {
     .analytics-wrapper { padding: 18px; }
     .analytics-hero-header { padding: 18px; }
     .analytics-hero-header h2 { font-size: 1.2rem; }
+    .cohort-toggle-group { width: 100%; justify-content: space-between; }
+    .cohort-toggle-btn { flex: 1; text-align: center; font-size: 0.68rem; padding: 5px 8px; }
 
     .doc-card { padding: 14px; }
     .doc-icon { font-size: 1.35rem; margin-bottom: 8px; }

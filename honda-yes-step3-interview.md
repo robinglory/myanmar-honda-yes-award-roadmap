@@ -71,7 +71,64 @@ Honda Y-E-S Interview နဲ့ MEXT Embassy Final Interview နှစ်ခု�
 
 ---
 
-## ၄။ Interview မှာ English စကားပြော ဦးစားပေးရမယ့် အဆင့်ဆင့်
+## ၄။ AI ဖြင့် ညစဉ် Mock Interview လေ့ကျင့်နည်း
+
+အင်တာဗျူးအတွက် ပါးစပ်ကနေ တကယ်အသံထွက်ပြီး အပြန်အလှန် စကားပြောလေ့ကျင့်ဖို့  **AI (Gemini သို့မဟုတ် ChatGPT)** ရဲ့ Voice Mode / Live Conversation ကို အသုံးပြုတာဟာ အထိရောက်ဆုံး နည်းလမ်းတစ်ခု ဖြစ်ပါတယ်။
+
+### ဘယ်လို အချိန်ဇယားနဲ့ ပြင်ဆင်မလဲ?
+* **တစ်နေ့ အနည်းဆုံး ၁ နာရီ (ညဘက်):** ညတိုင်း အနည်းဆုံး ၁ နာရီလောက် အချိန်သီးသန့်ပေးပြီး AI နဲ့ အင်တာဗျူး အစမ်းလေ့ကျင့်ပါ။
+* **Free Plan vs. Pro Plan:** အခြေခံ Free Plan တွေနဲ့လည်း နေ့စဉ် အမေးအဖြေ လေ့ကျင့်လို့ ရပါတယ်။ အကယ်၍ ဖိုင်တွေ အများကြီး တစ်ပြိုင်နက်တည်း ကျွေးပြီး အချိန်အကြာကြီး မပြတ်တမ်း Voice Conversation နဲ့ အသေးစိတ် လေ့ကျင့်ချင်ရင်တော့ Pro Plan တွေက ပိုပြီး အဆင်ပြေစေပါတယ်။
+
+### အရေးကြီးဆုံး လျှို့ဝှက်ချက် — ကိုယ့်ရဲ့ Documents တွေ အရင်ကျွေးပါ
+AI ကို *"Honda Y-E-S အင်တာဗျူး မေးခွန်းတွေ မေးပေးပါ"* လို့ ဒီအတိုင်း ခိုင်းလိုက်ရင် ယေဘုယျဆန်တဲ့ မေးခွန်းတွေပဲ မေးပါလိမ့်မယ်။ တကယ့် ဒိုင်လူကြီးတွေလို ကိုယ့်အကြောင်း အသေးစိတ် နှိုက်မေးနိုင်အောင် Chat မစခင် အောက်ပါဖိုင်တွေကို အရင် Upload တင်ပေးပါ—
+1. **Stage 2 မှာ ဖြေခဲ့တဲ့ Myanmar Essay** (ကိုယ့်ရဲ့ အတွေးအခေါ် အတိမ်အနက်ကို AI သိစေရန်)
+2. **Stage 3 မှာ ဖြေခဲ့တဲ့ English Essay** (ဒိုင်တွေ အဓိက Follow-up လိုက်မေးမယ့် အချက်များကို AI ထုတ်မေးနိုင်ရန်)
+3. **ကိုယ်လုပ်ခဲ့တဲ့ Engineering Projects မှတ်စုများ (Notes / Abstracts)**
+
+### Copy-Paste လုပ်ပြီး အသုံးပြုနိုင်မည့် Honda Y-E-S Mock Interview Prompt
+အောက်ပါ Prompt ထဲက `[...]` နေရာလေးတွေမှာ ကိုယ့်အချက်အလက်ကို ဖြည့်ပြီး (ကိုယ့် Essay ဖိုင်တွေနဲ့အတူ) AI ကို ပို့ပေးလိုက်ပါ—
+
+```text
+Act as a highly professional, realistic, and strict Honda Y-E-S Award Myanmar Final Interview Selection Panel (comprising representatives from Honda Foundation Japan and the Myanmar Association of Japan Alumni - MAJA).
+
+I have attached my preparation notes, my Myanmar Essay, and my English Essay. Your responsibility is to simulate an authentic, rigorous Honda Y-E-S Final Interview based directly on my submitted essays, engineering background, and the "Eco-Technology and Humane Civilization" philosophy.
+
+### 1. Candidate Context (Replace with your own details)
+- Name: [Your Name, e.g., Aung Kyaw]
+- University & Major: [Your University & Major, e.g., Mechanical Engineering, YTU]
+- Key Engineering Project: [Brief 1-sentence summary of your project, e.g., Solar-powered smart irrigation controller for rural farms]
+
+### 2. Interview Simulation Rules
+- Greet me professionally and ask me to introduce myself in 1 minute.
+- Ask approximately 7 to 8 questions, ONE question at a time. Wait for my complete spoken/written answer before asking the next question.
+- Do NOT break character, offer encouragement, or give model answers during the interview unless I explicitly say "[PAUSE] Give me feedback."
+- Do NOT accept vague or memorized textbook answers. If my answer lacks depth or concrete evidence, interrupt and ask sharp follow-up questions ("Why?", "How exactly did you build that?", "What if it fails?").
+
+### 3. Question Priorities (Derived from My Essays & Background)
+1. Deep follow-up questions probing the exact claims, Problem -> Cause -> Solution -> Role chain, and feasibility of ideas written in my English Essay.
+2. Technical specifics of my engineering project (distinguishing my personal contribution from group work).
+3. Understanding of "Eco-Technology" — balancing technological advancement with environmental sustainability and human well-being.
+4. Japan–Myanmar bilateral perspective: What specific engineering discipline, long-term thinking, or technology transfer can I learn from Japan and adapt to Myanmar?
+5. Personal weakness, project failure, or leadership challenge (testing maturity and self-reflection).
+6. Post-award vision and concrete plans for Stage 2 (Honda Y-E-S Award Plus — Master's/PhD or 10-week internship in Japan).
+
+### 4. Strict Post-Interview Assessment
+Once the interview concludes, step out of character and provide an honest, critical evaluation (do NOT inflate scores just to be polite):
+
+**A. Thinking Depth, Real-World Impact & Eco-Tech Mindset (25 Points)**
+- Evaluate logical structure, authenticity, technical ownership of projects, and practical feasibility in Myanmar.
+
+**B. English Communication & Maturity Assessment (25 Points)**
+- Evaluate Clarity (1st priority), Fluency (2nd priority), Confidence (3rd priority), grammar, and ability to handle pressure without memorized scripts.
+
+Highlight specific weak answers, contradictions with my essays, filler words, and exact steps to improve before tomorrow's panel. When I say "Let's begin," start the interview.
+```
+
+> **အကြံပြုချက်:** ပထမတစ်ကြိမ် လေ့ကျင့်ပြီးလို့ ကိုယ်ထပ်လေ့ကျင့်ချင်တဲ့ မေးခွန်းအသစ်တွေ ရှိရင် *"Next round, incorporate these additional tough questions into the simulation..."* လို့ ထပ်ဖြည့်ခိုင်းနိုင်သလို၊ အင်တာဗျူးမတိုင်ခင် တစ်ညအလိုမှာ **၁၀ မိနစ်တိတိ အချိန်မှတ်ပြီး (10-Minute Timed Session)** နောက်ဆုံးအကြိမ် စမ်းဖြေကြည့်ပါ။
+
+---
+
+## ၅။ Interview မှာ English စကားပြော ဦးစားပေးရမယ့် အဆင့်ဆင့်
 
 အင်တာဗျူးမှာ English လိုဖြေရမှာမို့ *"Grammar မှားသွားရင် ဘယ်လိုလုပ်မလဲ"* ဆိုပြီး စိုးရိမ်နေတတ်ကြပါတယ်။ တကယ်တမ်း ဦးစားပေးရမယ့် အစီအစဉ်က အောက်ကအတိုင်းပါ—
 
@@ -81,7 +138,7 @@ Honda Y-E-S Interview နဲ့ MEXT Embassy Final Interview နှစ်ခု�
 
 ---
 
-## ၅။ ပြိုင်ပွဲပြီးခါနီး လက်ပန်းကျမှုနဲ့ စိတ်ဓာတ်မကျအောင် ထိန်းနည်း
+## ၆။ ပြိုင်ပွဲပြီးခါနီး လက်ပန်းကျမှုနဲ့ စိတ်ဓာတ်မကျအောင် ထိန်းနည်း
 
 တက္ကသိုလ်အဆင့်ကနေ Myanmar Essay၊ English Essay အဆင့်ဆင့် ဖြတ်လာပြီး Final Interview နားနီးလာတဲ့အခါ **လက်ပန်းကျတာ (Burnout) နဲ့ ကိုယ့်ကိုယ်ကိုယ် သံသယဝင်တာ (Self-doubt)** က လူတိုင်းနီးပါး ဖြစ်တတ်ပါတယ်။
 
@@ -93,11 +150,11 @@ Honda Y-E-S Interview နဲ့ MEXT Embassy Final Interview နှစ်ခု�
 
 ---
 
-## ၆။ Final Interview မဝင်ခင် Checklist
+## ၇။ Final Interview မဝင်ခင် Checklist
 
 1. **ကိုယ်ရေးခဲ့တဲ့ Essay ကို ပြန်သုံးသပ်ပါ:** Stage 3 မှာ ကိုယ်ရေးခဲ့တဲ့ အဓိကအချက်တွေနဲ့ ထည့်ရေးခဲ့တဲ့ Project တွေကို ပြန်မှတ်မိအောင် ဖတ်ထားပါ။
 2. **Supporting Documents တွေ အသင့်ထားပါ:** ကိုယ်ပြောမယ့် Project ပုံတွေ၊ Certificate တွေ လိုအပ်ရင် ပြနိုင်အောင် ကြိုစုထားပါ။
-3. **"Why? / How? / What if it fails?" ကို အနည်းဆုံး ၃ ကြိမ် လေ့ကျင့်ပါ:** အသံထွက်ပြီး English လို ပြန်ဖြေကျင့်ထားပါ။
+3. **AI ဖြင့် ညစဉ် ၁ နာရီ Mock Interview လေ့ကျင့်ပါ:** ကိုယ့် Essay ဖိုင်တွေကို Upload တင်ပြီး `"Why? / How? / What if it fails?"` မေးခွန်းတွေကို English လို အသံထွက် ပြန်ဖြေကျင့်ထားပါ။
 4. **Japan–Myanmar Angle ကို ၁ မိနစ်စာ ပြင်ထားပါ:** ဂျပန်ရဲ့ Discipline / Eco-Technology နဲ့ မြန်မာနိုင်ငံအတွက် ကိုယ့်ရဲ့ Role ကို ချိတ်ပြောနိုင်အောင် ကြိုစီထားပါ။
 5. **အိပ်ရေးဝအောင် အိပ်ပါ:** အင်တာဗျူးခန်းထဲမှာ ဦးနှောက်ကြည်လင်ပြီး ပြုံးပြုံးရွှင်ရွှင်နဲ့ စကားပြောနိုင်ဖို့က အရေးအကြီးဆုံးပါ။
 
